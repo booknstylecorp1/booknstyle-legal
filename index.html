@@ -1,20 +1,30 @@
 <!DOCTYPE html>
 <html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://booknstyle.com https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Legal | BookNStyle</title>
 <meta name="theme-color" content="#0A0B11">
 <meta name="color-scheme" content="dark">
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAEfUlEQVR42r2Xy48UVRTGf/fWreoHPU8GGGBGHV4Oo1GJRhfCghgjJMLGP0DjyrhyYeLKhYkmbDTBnQuNhugCjYnRRBJJBJUgiQSBGIyKo5GHCPO0u7qr6tY9LqqmnUaYmYYeT9Kdvou+59zv+85LrR68R5hnkp+0Bq0UnTAngnPZ7+uvNK3OBd94+EaBgNAZU/lXYoXEpqh5UZj5Ly8XsmMUO1LXKfeZeVpR8DW+ZwijtImEmXt5uWBwAvXYopSiQ+g3LRWhFllKgaFc8AijzI8WAd94ANQji1aKDvtu0qCVoh5ZIPMpAjo7KKLEofVyuG41rTNfvlH5WQNCxzlfkA6XKVxrMFqpJatdKdVESZyQOkEp8PJXOJFmGiulELn5zZJTYtqJPE5S6lECQMH3KBcDkjRlZjZEK0WlHGA8TeqydAt8D7cIsmYx4aRO6CoHbN2wmnUDFbaNrkVrxYUrs5w8d4mR9X1sGu7n1I+X+fK7caZmG/R2FRka7OHc+b/orhQXREIvFIDkomnElqMnxwmjhGeevJ9n9zzAulUVjpz8jQ8P/0CaOt5+eS8fvPoUW0dWsXvHKK88/zgbhvoXTWe9VPhFII4tE9M1rk3XCMMYrRXWOt779HvGL04yNjLA/hd3sWv73Tw4NsTOhzfeHgX/FSHo/IPKggp8j9imhPWYUuBhlGP/ga85fPxn3jp4nKE1vdRji3eTFNftVBIREOcQl4JIMytcLrpi4NGILOcvTPLRF2cY2zTIGy/tYfMdK4mT1h7QfgA5D1kADmtTothydSpkeE03W4Z7uTZV47V3j1ELY4znMT1b5+Ch01yZqGI8fUMxmvaKaRaAFejrKjB210q2jgywd/smXn//BO98dpaZWkT3ioA0FRLrOHTsJ4qBuWmV1W0CgEiGgHMOJ0I1jJmYCRm9s589j26kr1KkEaV5Q1NUSsGCJb5tClzq0AhTsw3O/T7J0VN/sO/ACTav72Hfczt484WddK8IsKlDqWwY6UgaztUFkRSXOjwNxcAw0Fti8u+Iz78dZ3Im5JGxQZ7ePUbYSJY0UZlbEqHOeoFI1g+0gmoY42mo1hqMDvdlZXgJTaY9CpjLAmlVtALfU1ibohXU6nGTgo4FoADnBGtTrLU454Cs4yVWGOwv42tAHJ988+sNc/72KFAQGE132cfTiqKfxR4lKY9tW88TDw1x6VqV/R+f4cjpi1SK/qJlGECtXXev+EZTnzcotnRDESpFny1DPQz2l7lvw8qsG16tcuqXCXrKPluGe/lzMuSrs5e5Ot2gq+QvqH4RKBU8EusWDuB6s6mjHqdAhkapYBAnVBsW54Ry0RAYveh0NT8A40SWPIT6RlPwveYlqcv+21X2M43kWbFkTYlgci3habVo0RDJKGlZOHJxtrsjoMC5PAsSKxR83fZFt7SmucxXYjNfWilIbMZrqWCywXIZHEsOeSnfvrIVLU9DpRRhlFIueKwoGKJkmVazINNPGP07G5j5004YWXzjUQj0/7+cziGRWEdil3M9b73zH2nFS9coRNyOAAAAAElFTkSuQmCC">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..500;1,6..96,400..500&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="preload" href="/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/bodoni-moda-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <style>
   /* BookNStyle legal pages in the booknstyle.com "Editorial Luxe" look (web/site/styles.css):
      ink ground with a soft champagne light, the mark + BOOKNSTYLE lockup, Bodoni Moda headings,
      Inter text tuned for long reading (17px, line height 1.7, about 68 characters a line) and
      champagne links that stay underlined. Dark only, like the website. The print styles at the
      end give black text on white paper. Every page in docs/ carries this same block: change
-     one, change them all (then copy each page to the booknstyle-legal repo). */
+     one, change them all (then copy each page, and the docs/fonts folder, to the booknstyle-legal repo). */
+  /* Fonts (R24): hosted on this site, not on Google's servers. docs/fonts is published as /fonts/
+     (SIL Open Font License); the same files as booknstyle.com/assets/fonts. No extra connections,
+     and with the preloads above the headings are drawn in Bodoni from the first paint instead of
+     jumping when it arrives. If /fonts/ is ever missing, the website's copy is the second source.
+     Latin only, like the website. */
+  @font-face { font-family: "Bodoni Moda"; font-style: normal; font-weight: 400 500; font-display: swap; src: url("/fonts/bodoni-moda.woff2") format("woff2"), url("https://booknstyle.com/assets/fonts/bodoni-moda.woff2") format("woff2"); }
+  @font-face { font-family: "Bodoni Moda"; font-style: italic; font-weight: 400 500; font-display: swap; src: url("/fonts/bodoni-moda-italic.woff2") format("woff2"), url("https://booknstyle.com/assets/fonts/bodoni-moda-italic.woff2") format("woff2"); }
+  @font-face { font-family: "Inter"; font-style: normal; font-weight: 400 600; font-display: swap; src: url("/fonts/inter.woff2") format("woff2"), url("https://booknstyle.com/assets/fonts/inter.woff2") format("woff2"); }
   :root {
     --ink-0: #0A0B11; --navy: #16182B; --navy-2: #1D2038;
     --text: #F5F4EE; --text-body: rgba(245, 244, 238, .86); --text-2: rgba(245, 244, 238, .76); --text-3: rgba(245, 244, 238, .58);
@@ -128,6 +138,23 @@
   .pill:hover svg { transform: translateX(4px); }
   .cta { margin: 36px 0 0; text-align: center; }
 
+  /* Contents (Terms and Privacy, R24): a navy card that lists every section, one tap to each, and a
+     quiet "Back to top" after each section. Layout only: each entry is its heading, word for word. */
+  .toc {
+    margin: 0 0 clamp(34px, 5vw, 48px); padding: 22px 24px 10px; border-radius: 22px; border: 1px solid var(--line); background: var(--card);
+    box-shadow: 0 30px 60px -36px rgba(0, 0, 0, .85), inset 0 1px 0 rgba(255, 255, 255, .05);
+  }
+  .toc__title { margin: 0 0 10px; font-size: .75rem; font-weight: 600; line-height: 1.4; letter-spacing: .2em; text-transform: uppercase; color: var(--champ-l); }
+  .toc ol { margin: 0 0 10px; }
+  .toc li { margin: 0; font-size: .9375rem; line-height: 1.45; }
+  .toc a { display: inline-block; padding: 5px 0; color: var(--text-body); text-decoration-color: rgba(223, 185, 144, .35); }
+  .toc a:hover { color: var(--champ-l); }
+  h2[id] { scroll-margin-top: 20px; }
+  .totop { margin: 1.4rem 0 0; text-align: right; font-size: .8125rem; line-height: 1.4; }
+  .totop a { display: inline-block; padding: 8px 0 8px 12px; color: var(--text-3); text-decoration-color: rgba(245, 244, 238, .25); }
+  .totop a:hover { color: var(--champ-l); }
+  @media (prefers-reduced-motion: no-preference) { html:has(.toc) { scroll-behavior: smooth; } }
+
   /* Page list (legal home and the 404 page) */
   .doc-links { display: grid; gap: 12px; margin: 0; }
   .doc-links br { display: none; }
@@ -211,6 +238,10 @@
     .contact strong { display: inline; margin: 0; font-size: inherit; letter-spacing: 0; text-transform: none; }
     .pill { display: inline; min-height: 0; padding: 0; border-radius: 0; background: none !important; box-shadow: none !important; color: #000 !important; font-size: inherit; font-weight: 400; text-decoration: underline; }
     .cta { margin-top: 12pt; text-align: left; }
+    .toc { margin: 0 0 12pt; padding: 8pt 12pt 2pt; border: .75pt solid #888; border-radius: 6pt; background: none !important; box-shadow: none !important; break-inside: avoid; }
+    .toc__title { margin-bottom: 4pt; color: #000 !important; letter-spacing: .1em; }
+    .toc a { display: inline; padding: 0; }
+    .totop { display: none !important; }
     .doc-links { gap: 6pt; }
     .doc-links a { min-height: 0; padding: 6pt 10pt; border: .75pt solid #888; border-radius: 6pt; background: none !important; box-shadow: none !important; color: #000 !important; font-size: 13pt; }
     table { display: table !important; margin: 8pt 0 12pt; border: .75pt solid #888; border-radius: 0; background: none !important; font-size: 9.5pt; }
@@ -227,7 +258,7 @@
 <div class="title">
 <h1>BookNStyle <em>Legal</em></h1>
 </div>
-<p class="doc-links"><a href="/terms/">Terms of Service<span class="go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><br><a href="/privacy/">Privacy Policy<span class="go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></p>
+<p class="doc-links"><a href="/terms/">Terms of Service<span class="go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><br><a href="/privacy/">Privacy Policy<span class="go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><br><a href="/health-data/">Consumer Health Data Privacy Policy<span class="go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></p>
 </main>
-<footer>BookNStyle LLC · 111 Great Neck Road, Great Neck, <span class="nowrap">New York 11021</span> · <a href="mailto:support@booknstyle.com">support@booknstyle.com</a></footer>
+<footer>BookNStyle LLC · 111 Great Neck Road, Suite 306, Great Neck, <span class="nowrap">New York 11021</span> · <a href="mailto:support@booknstyle.com">support@booknstyle.com</a></footer>
 </body></html>

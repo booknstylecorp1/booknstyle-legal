@@ -1,20 +1,30 @@
 <!DOCTYPE html>
 <html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://booknstyle.com https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Delete Your Account | BookNStyle</title>
 <meta name="theme-color" content="#0A0B11">
 <meta name="color-scheme" content="dark">
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAEfUlEQVR42r2Xy48UVRTGf/fWreoHPU8GGGBGHV4Oo1GJRhfCghgjJMLGP0DjyrhyYeLKhYkmbDTBnQuNhugCjYnRRBJJBJUgiQSBGIyKo5GHCPO0u7qr6tY9LqqmnUaYmYYeT9Kdvou+59zv+85LrR68R5hnkp+0Bq0UnTAngnPZ7+uvNK3OBd94+EaBgNAZU/lXYoXEpqh5UZj5Ly8XsmMUO1LXKfeZeVpR8DW+ZwijtImEmXt5uWBwAvXYopSiQ+g3LRWhFllKgaFc8AijzI8WAd94ANQji1aKDvtu0qCVoh5ZIPMpAjo7KKLEofVyuG41rTNfvlH5WQNCxzlfkA6XKVxrMFqpJatdKdVESZyQOkEp8PJXOJFmGiulELn5zZJTYtqJPE5S6lECQMH3KBcDkjRlZjZEK0WlHGA8TeqydAt8D7cIsmYx4aRO6CoHbN2wmnUDFbaNrkVrxYUrs5w8d4mR9X1sGu7n1I+X+fK7caZmG/R2FRka7OHc+b/orhQXREIvFIDkomnElqMnxwmjhGeevJ9n9zzAulUVjpz8jQ8P/0CaOt5+eS8fvPoUW0dWsXvHKK88/zgbhvoXTWe9VPhFII4tE9M1rk3XCMMYrRXWOt779HvGL04yNjLA/hd3sWv73Tw4NsTOhzfeHgX/FSHo/IPKggp8j9imhPWYUuBhlGP/ga85fPxn3jp4nKE1vdRji3eTFNftVBIREOcQl4JIMytcLrpi4NGILOcvTPLRF2cY2zTIGy/tYfMdK4mT1h7QfgA5D1kADmtTothydSpkeE03W4Z7uTZV47V3j1ELY4znMT1b5+Ch01yZqGI8fUMxmvaKaRaAFejrKjB210q2jgywd/smXn//BO98dpaZWkT3ioA0FRLrOHTsJ4qBuWmV1W0CgEiGgHMOJ0I1jJmYCRm9s589j26kr1KkEaV5Q1NUSsGCJb5tClzq0AhTsw3O/T7J0VN/sO/ACTav72Hfczt484WddK8IsKlDqWwY6UgaztUFkRSXOjwNxcAw0Fti8u+Iz78dZ3Im5JGxQZ7ePUbYSJY0UZlbEqHOeoFI1g+0gmoY42mo1hqMDvdlZXgJTaY9CpjLAmlVtALfU1ibohXU6nGTgo4FoADnBGtTrLU454Cs4yVWGOwv42tAHJ988+sNc/72KFAQGE132cfTiqKfxR4lKY9tW88TDw1x6VqV/R+f4cjpi1SK/qJlGECtXXev+EZTnzcotnRDESpFny1DPQz2l7lvw8qsG16tcuqXCXrKPluGe/lzMuSrs5e5Ot2gq+QvqH4RKBU8EusWDuB6s6mjHqdAhkapYBAnVBsW54Ry0RAYveh0NT8A40SWPIT6RlPwveYlqcv+21X2M43kWbFkTYlgci3habVo0RDJKGlZOHJxtrsjoMC5PAsSKxR83fZFt7SmucxXYjNfWilIbMZrqWCywXIZHEsOeSnfvrIVLU9DpRRhlFIueKwoGKJkmVazINNPGP07G5j5004YWXzjUQj0/7+cziGRWEdil3M9b73zH2nFS9coRNyOAAAAAElFTkSuQmCC">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..500;1,6..96,400..500&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="preload" href="/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/bodoni-moda-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <style>
   /* BookNStyle legal pages in the booknstyle.com "Editorial Luxe" look (web/site/styles.css):
      ink ground with a soft champagne light, the mark + BOOKNSTYLE lockup, Bodoni Moda headings,
      Inter text tuned for long reading (17px, line height 1.7, about 68 characters a line) and
      champagne links that stay underlined. Dark only, like the website. The print styles at the
      end give black text on white paper. Every page in docs/ carries this same block: change
-     one, change them all (then copy each page to the booknstyle-legal repo). */
+     one, change them all (then copy each page, and the docs/fonts folder, to the booknstyle-legal repo). */
+  /* Fonts (R24): hosted on this site, not on Google's servers. docs/fonts is published as /fonts/
+     (SIL Open Font License); the same files as booknstyle.com/assets/fonts. No extra connections,
+     and with the preloads above the headings are drawn in Bodoni from the first paint instead of
+     jumping when it arrives. If /fonts/ is ever missing, the website's copy is the second source.
+     Latin only, like the website. */
+  @font-face { font-family: "Bodoni Moda"; font-style: normal; font-weight: 400 500; font-display: swap; src: url("/fonts/bodoni-moda.woff2") format("woff2"), url("https://booknstyle.com/assets/fonts/bodoni-moda.woff2") format("woff2"); }
+  @font-face { font-family: "Bodoni Moda"; font-style: italic; font-weight: 400 500; font-display: swap; src: url("/fonts/bodoni-moda-italic.woff2") format("woff2"), url("https://booknstyle.com/assets/fonts/bodoni-moda-italic.woff2") format("woff2"); }
+  @font-face { font-family: "Inter"; font-style: normal; font-weight: 400 600; font-display: swap; src: url("/fonts/inter.woff2") format("woff2"), url("https://booknstyle.com/assets/fonts/inter.woff2") format("woff2"); }
   :root {
     --ink-0: #0A0B11; --navy: #16182B; --navy-2: #1D2038;
     --text: #F5F4EE; --text-body: rgba(245, 244, 238, .86); --text-2: rgba(245, 244, 238, .76); --text-3: rgba(245, 244, 238, .58);
@@ -128,6 +138,23 @@
   .pill:hover svg { transform: translateX(4px); }
   .cta { margin: 36px 0 0; text-align: center; }
 
+  /* Contents (Terms and Privacy, R24): a navy card that lists every section, one tap to each, and a
+     quiet "Back to top" after each section. Layout only: each entry is its heading, word for word. */
+  .toc {
+    margin: 0 0 clamp(34px, 5vw, 48px); padding: 22px 24px 10px; border-radius: 22px; border: 1px solid var(--line); background: var(--card);
+    box-shadow: 0 30px 60px -36px rgba(0, 0, 0, .85), inset 0 1px 0 rgba(255, 255, 255, .05);
+  }
+  .toc__title { margin: 0 0 10px; font-size: .75rem; font-weight: 600; line-height: 1.4; letter-spacing: .2em; text-transform: uppercase; color: var(--champ-l); }
+  .toc ol { margin: 0 0 10px; }
+  .toc li { margin: 0; font-size: .9375rem; line-height: 1.45; }
+  .toc a { display: inline-block; padding: 5px 0; color: var(--text-body); text-decoration-color: rgba(223, 185, 144, .35); }
+  .toc a:hover { color: var(--champ-l); }
+  h2[id] { scroll-margin-top: 20px; }
+  .totop { margin: 1.4rem 0 0; text-align: right; font-size: .8125rem; line-height: 1.4; }
+  .totop a { display: inline-block; padding: 8px 0 8px 12px; color: var(--text-3); text-decoration-color: rgba(245, 244, 238, .25); }
+  .totop a:hover { color: var(--champ-l); }
+  @media (prefers-reduced-motion: no-preference) { html:has(.toc) { scroll-behavior: smooth; } }
+
   /* Page list (legal home and the 404 page) */
   .doc-links { display: grid; gap: 12px; margin: 0; }
   .doc-links br { display: none; }
@@ -211,6 +238,10 @@
     .contact strong { display: inline; margin: 0; font-size: inherit; letter-spacing: 0; text-transform: none; }
     .pill { display: inline; min-height: 0; padding: 0; border-radius: 0; background: none !important; box-shadow: none !important; color: #000 !important; font-size: inherit; font-weight: 400; text-decoration: underline; }
     .cta { margin-top: 12pt; text-align: left; }
+    .toc { margin: 0 0 12pt; padding: 8pt 12pt 2pt; border: .75pt solid #888; border-radius: 6pt; background: none !important; box-shadow: none !important; break-inside: avoid; }
+    .toc__title { margin-bottom: 4pt; color: #000 !important; letter-spacing: .1em; }
+    .toc a { display: inline; padding: 0; }
+    .totop { display: none !important; }
     .doc-links { gap: 6pt; }
     .doc-links a { min-height: 0; padding: 6pt 10pt; border: .75pt solid #888; border-radius: 6pt; background: none !important; box-shadow: none !important; color: #000 !important; font-size: 13pt; }
     table { display: table !important; margin: 8pt 0 12pt; border: .75pt solid #888; border-radius: 0; background: none !important; font-size: 9.5pt; }
@@ -227,7 +258,7 @@
 
 <div class="title">
 <h1>Delete your <em>BookNStyle account</em></h1>
-<p class="meta"><span class="nowrap"><strong>App:</strong> BookNStyle &nbsp;·</span>&nbsp; <span class="nowrap"><strong>Developer:</strong> BookNStyle LLC &nbsp;·</span>&nbsp; <strong class="nowrap">Last updated: October 31, 2026</strong></p>
+<p class="meta"><span class="nowrap"><strong>App:</strong> BookNStyle &nbsp;·</span>&nbsp; <span class="nowrap"><strong>Developer:</strong> BookNStyle LLC &nbsp;·</span>&nbsp; <strong class="nowrap">Last updated: November 24, 2026</strong></p>
 </div>
 
 <p>This page explains how to request deletion of your BookNStyle account and the data associated with it, what gets deleted, what we are required to keep, and for how long.</p>
@@ -237,13 +268,15 @@
 <div class="steps">
 <ol>
   <li>Open the <strong>BookNStyle</strong> app and sign in.</li>
-  <li>Cancel any upcoming appointments first (clients in <strong>Bookings</strong>, professionals in <strong>Schedule</strong>). The app asks you to do this before deleting.</li>
   <li>Tap the <strong>You</strong> tab (the rightmost tab). It's the same for clients and professionals.</li>
   <li>Scroll to the bottom of the screen, past <em>Sign out</em>.</li>
   <li>Tap <strong>Delete account</strong>.</li>
-  <li>Confirm when prompted. Deletion begins immediately and you are signed out.</li>
+  <li>Confirm when prompted. Unless something must finish first (see below), deletion begins immediately and you are signed out.</li>
 </ol>
 </div>
+
+<p>Deleting your account also cancels your upcoming appointments. If you're a client, each one is cancelled under your pro's cancellation policy, as if you cancelled it, and no late-cancellation fee is charged on it. If you're a professional, each client is told, deposits are refunded in full, and they receive a booking credit. The app shows what this means for your bookings before you confirm.</p>
+<p>A few things must finish first. If a booking is within 24 hours of its start, cancel it yourself first, and your pro's late-cancellation fee may apply. You can delete your account once an appointment in progress is finished and paid, a pro's 72-hour window to charge a late-cancellation or no-show fee has closed, a checkout has finished, any open card dispute is decided, and any charge to your account is paid. The app tells you what is holding the deletion and when you can delete.</p>
 
 <h2>If you cannot sign in</h2>
 <p>Email <a href="mailto:support@booknstyle.com">support@booknstyle.com</a> from the email address on your account, with the subject <strong>&quot;Delete my account&quot;</strong>. We verify ownership of the address before acting on the request and complete verified requests within <strong>30 days</strong>.</p>
@@ -258,7 +291,7 @@
   <li>Your messages, reviews, ratings, and favorites</li>
   <li>Your saved payment methods, which are removed from our payment processor</li>
   <li>For professionals: a BookNStyle Pro plan billed by BookNStyle is cancelled immediately, with no further charges (no refund for the current period). A plan bought in the iPhone app is billed by Apple: deleting your account does not cancel it, so cancel it in Settings &gt; Apple Account &gt; Subscriptions.</li>
-  <li>For professionals: your business profile, service menu, availability, and intake forms</li>
+  <li>For professionals: your business profile, list of services, availability, and intake forms</li>
   <li>Your push-notification tokens and device identifiers</li>
 </ul>
 
@@ -290,7 +323,7 @@
   <tr>
     <td>Copies inside routine encrypted backups</td>
     <td data-label="Why">Backups are written as whole snapshots and cannot be edited individually</td>
-    <td data-label="How long">Not deleted on a fixed schedule; used only to recover from data loss (our hosting provider&rsquo;s own backups expire after a limited time)</td>
+    <td data-label="How long">Up to <strong>12 months</strong>; used only to recover from data loss (our hosting provider&rsquo;s own backups expire after a limited time)</td>
   </tr>
   <tr>
     <td>Aggregated or de-identified statistics</td>
@@ -299,10 +332,10 @@
   </tr>
 </table>
 
-<p>Payment records held by our payment processor, Stripe, are subject to Stripe&rsquo;s own retention requirements as a regulated financial-services provider. Reviews you wrote may remain visible in anonymized form, with your name and photo removed.</p>
+<p>Payment records held by our payment processor, Stripe, are subject to Stripe&rsquo;s own retention requirements as a regulated financial-services provider. When a client deletes their account, the record of a past booking stays with the professional, without the client's account, name, note, or ID photo.</p>
 
 <h2>Deleting some data without deleting your account</h2>
-<p>You do not have to close your account to remove specific content. In the app you can delete individual photos, reviews, messages, and saved payment methods, and professionals can remove services and intake forms. To request removal of particular data, email <a href="mailto:support@booknstyle.com">support@booknstyle.com</a> describing what you would like removed.</p>
+<p>You do not have to close your account to remove specific content. In the app you can delete individual photos, reviews, messages, and saved payment methods, and professionals can remove services and intake forms. A government-issued ID photo is deleted automatically 30 days after the appointment it was for, even if you keep your account. To request removal of particular data, email <a href="mailto:support@booknstyle.com">support@booknstyle.com</a> describing what you would like removed.</p>
 
 <h2>Timing</h2>
 <p>In-app deletion takes effect immediately. Copies may remain in our encrypted backups, as described above. Email requests are completed within 30 days of verifying your identity.</p>
