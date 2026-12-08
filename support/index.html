@@ -8,14 +8,18 @@
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAEfUlEQVR42r2Xy48UVRTGf/fWreoHPU8GGGBGHV4Oo1GJRhfCghgjJMLGP0DjyrhyYeLKhYkmbDTBnQuNhugCjYnRRBJJBJUgiQSBGIyKo5GHCPO0u7qr6tY9LqqmnUaYmYYeT9Kdvou+59zv+85LrR68R5hnkp+0Bq0UnTAngnPZ7+uvNK3OBd94+EaBgNAZU/lXYoXEpqh5UZj5Ly8XsmMUO1LXKfeZeVpR8DW+ZwijtImEmXt5uWBwAvXYopSiQ+g3LRWhFllKgaFc8AijzI8WAd94ANQji1aKDvtu0qCVoh5ZIPMpAjo7KKLEofVyuG41rTNfvlH5WQNCxzlfkA6XKVxrMFqpJatdKdVESZyQOkEp8PJXOJFmGiulELn5zZJTYtqJPE5S6lECQMH3KBcDkjRlZjZEK0WlHGA8TeqydAt8D7cIsmYx4aRO6CoHbN2wmnUDFbaNrkVrxYUrs5w8d4mR9X1sGu7n1I+X+fK7caZmG/R2FRka7OHc+b/orhQXREIvFIDkomnElqMnxwmjhGeevJ9n9zzAulUVjpz8jQ8P/0CaOt5+eS8fvPoUW0dWsXvHKK88/zgbhvoXTWe9VPhFII4tE9M1rk3XCMMYrRXWOt779HvGL04yNjLA/hd3sWv73Tw4NsTOhzfeHgX/FSHo/IPKggp8j9imhPWYUuBhlGP/ga85fPxn3jp4nKE1vdRji3eTFNftVBIREOcQl4JIMytcLrpi4NGILOcvTPLRF2cY2zTIGy/tYfMdK4mT1h7QfgA5D1kADmtTothydSpkeE03W4Z7uTZV47V3j1ELY4znMT1b5+Ch01yZqGI8fUMxmvaKaRaAFejrKjB210q2jgywd/smXn//BO98dpaZWkT3ioA0FRLrOHTsJ4qBuWmV1W0CgEiGgHMOJ0I1jJmYCRm9s589j26kr1KkEaV5Q1NUSsGCJb5tClzq0AhTsw3O/T7J0VN/sO/ACTav72Hfczt484WddK8IsKlDqWwY6UgaztUFkRSXOjwNxcAw0Fti8u+Iz78dZ3Im5JGxQZ7ePUbYSJY0UZlbEqHOeoFI1g+0gmoY42mo1hqMDvdlZXgJTaY9CpjLAmlVtALfU1ibohXU6nGTgo4FoADnBGtTrLU454Cs4yVWGOwv42tAHJ988+sNc/72KFAQGE132cfTiqKfxR4lKY9tW88TDw1x6VqV/R+f4cjpi1SK/qJlGECtXXev+EZTnzcotnRDESpFny1DPQz2l7lvw8qsG16tcuqXCXrKPluGe/lzMuSrs5e5Ot2gq+QvqH4RKBU8EusWDuB6s6mjHqdAhkapYBAnVBsW54Ry0RAYveh0NT8A40SWPIT6RlPwveYlqcv+21X2M43kWbFkTYlgci3habVo0RDJKGlZOHJxtrsjoMC5PAsSKxR83fZFt7SmucxXYjNfWilIbMZrqWCywXIZHEsOeSnfvrIVLU9DpRRhlFIueKwoGKJkmVazINNPGP07G5j5004YWXzjUQj0/7+cziGRWEdil3M9b73zH2nFS9coRNyOAAAAAElFTkSuQmCC">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..500;1,6..96,400..500&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap">
 <style>
   /* BookNStyle legal pages in the booknstyle.com "Editorial Luxe" look (web/site/styles.css):
-     ink ground with a soft champagne light, the mark + BOOKNSTYLE lockup, Bodoni Moda headings,
+     ink ground with a soft champagne light, the mark + BOOKNSTYLE lockup, Ibarra Real Nova headings,
      Inter text tuned for long reading (17px, line height 1.7, about 68 characters a line) and
      champagne links that stay underlined. Dark only, like the website. The print styles at the
      end give black text on white paper. Every page in docs/ carries this same block: change
      one, change them all (then copy each page to the booknstyle-legal repo). */
+  /* The serif (Dec 8 2026, in place of Bodoni Moda): Ibarra Real Nova, the app's own cut (one static
+     Medium and its italic, SIL Open Font License), hosted on this site in /fonts/ (docs/fonts). */
+  @font-face { font-family: "Ibarra Real Nova"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("/fonts/ibarra-real-nova.woff2") format("woff2"); }
+  @font-face { font-family: "Ibarra Real Nova"; font-style: italic; font-weight: 400 700; font-display: swap; src: url("/fonts/ibarra-real-nova-italic.woff2") format("woff2"); }
   :root {
     --ink-0: #0A0B11; --navy: #16182B; --navy-2: #1D2038;
     --text: #F5F4EE; --text-body: rgba(245, 244, 238, .86); --text-2: rgba(245, 244, 238, .76); --text-3: rgba(245, 244, 238, .58);
@@ -25,7 +29,7 @@
     --grad-gold-text: linear-gradient(100deg, #F0D3AE 0%, #DFB990 35%, #C8956A 70%, #E7C59D 100%);
     --rule-gold: linear-gradient(90deg, rgba(200, 149, 106, 0), #C8956A, rgba(200, 149, 106, 0));
     --card: linear-gradient(180deg, rgba(29, 32, 56, .9), rgba(22, 24, 43, .96));
-    --serif: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
+    --serif: "Ibarra Real Nova", "Baskerville", "Baskerville Old Face", Georgia, serif;
     --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     --ease-out: cubic-bezier(.16, 1, .3, 1);
     --measure: 36rem;
@@ -58,7 +62,7 @@
 
   main { position: relative; z-index: 1; width: 100%; max-width: calc(var(--measure) + 40px); margin: 0 auto; padding: clamp(36px, 5vw, 56px) 20px clamp(56px, 8vw, 88px); }
 
-  /* Title block: Bodoni with a gold italic, the date as a tracked eyebrow, a gold rule */
+  /* Title block: Ibarra Real Nova with a gold italic, the date as a tracked eyebrow, a gold rule */
   .title { margin-bottom: clamp(34px, 5vw, 48px); text-align: center; }
   .title::after { content: ""; display: block; width: 72px; height: 1px; margin: 30px auto 0; background: var(--rule-gold); }
   h1 {
